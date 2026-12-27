@@ -1,0 +1,6 @@
+{
+  "name": "NextDraft — Regional 24-Hour CV & Cover Letter Studio",
+  "description": "AI-verified CV and cover letter studio with multimodal intake extraction, fact-checked rewriting, ATS job-match auditing, regional currency pricing, WhatsApp booking, and client order tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
